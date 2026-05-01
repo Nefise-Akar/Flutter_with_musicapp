@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "986605912978",
+    "project_id": "musicmobil-99d60",
+    "storage_bucket": "musicmobil-99d60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986605912978:android:8d23dd0b8fd511fbe6774b",
+        "android_client_info": {
+          "package_name": "com.example.music_nef_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpgfKvh3Nxqzl_lS4P6eqIGAFrT5xESiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
